@@ -1,0 +1,6 @@
+<html>
+<style>
+   div{min-height:1em;}
+</style>
+<body>name: Build Android AAB<br/>on:<br/> workflow_dispatch:<br/> push:<br/> branches:<br/> - main<br/>jobs:<br/> build:<br/> runs-on: ubuntu-latest<br/> defaults:<br/> run:<br/> working-directory: mobile<br/> steps:<br/> - name: دریافت کد پروژه<br/> uses: actions/checkout@v4<br/> - name: نصب Flutter<br/> uses: subosito/flutter-action@v2<br/> with:<br/> channel: stable<br/> - name: دریافت وابستگی‌ها<br/> run: flutter pub get<br/> - name: ساخت فایل AAB<br/> run: flutter build appbundle --release<br/> - name: ذخیره خروجی<br/> uses: actions/upload-artifact@v4<br/> with:<br/> name: zaman-ba-arzesh-aab<br/> path: mobile/build/app/outputs/bundle/release/app-release.aab</body>
+</html>
