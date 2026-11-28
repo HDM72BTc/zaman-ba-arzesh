@@ -19,6 +19,9 @@ jobs:
         with:
           channel: stable
 
+            - name: Generate Android project files
+        run: flutter create . --platforms=android --project-name zaman_ba_arzesh
+
       - name: Get dependencies
         run: flutter pub get
 
