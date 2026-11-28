@@ -1,6 +1,27 @@
-<html>
-<style>
-   div{min-height:1em;}
-</style>
-<body>name: zaman_ba_arzesh<br/>description: اپ رزرو خدمات زمان باارزش<br/>publish_to: &quot;none&quot;<br/>version: 1.0.0+1<br/>environment:<br/> sdk: &quot;&gt;=3.4.0 &lt;4.0.0&quot;<br/>dependencies:<br/> flutter:<br/> sdk: flutter<br/> cupertino_icons: ^1.0.8<br/> dio: ^5.7.0<br/> flutter_secure_storage: ^9.2.2<br/> url_launcher: ^6.3.1<br/> app_links: ^6.3.2<br/>dev_dependencies:<br/> flutter_test:<br/> sdk: flutter<br/> flutter_lints: ^4.0.0<br/>flutter:<br/> uses-material-design: true<br/> assets:<br/> - assets/images/<br/> - assets/icons/</body>
-</html>
+name: zaman_ba_arzesh
+description: اپ رزرو خدمات زمان باارزش
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.2
+  url_launcher: ^6.3.1
+  app_links: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
