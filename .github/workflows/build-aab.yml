@@ -21,7 +21,8 @@ jobs:
 
       - name: Generate Android project files
         run: flutter create . --platforms=android --project-name zaman_ba_arzesh
-
+      - name: Build APK
+        run: flutter build apk --release --target main.dart
       - name: Get dependencies
         run: flutter pub get
 
@@ -33,3 +34,8 @@ jobs:
         with:
           name: zaman-ba-arzesh-aab
           path: build/app/outputs/bundle/release/app-release.aab
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: zaman-ba-arzesh-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
